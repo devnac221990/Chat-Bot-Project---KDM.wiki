@@ -3,10 +3,11 @@ KDM-Spring 2021
 Project Submission 1 (Due 3/09/2020 11:59 pm CST) 
 Team number: Group 2
 # Team Members: 
-### 1) Gireesh Kumar Muppalla
-### 2) Devna Chaturvedi
-### 3) Sai Harshvardhan Mylavarapu
-### 4) Yousef Almutairi
+### 1) Gireesh Kumar Muppalla - 16315548
+### 2) Devna Chaturvedi - 16307133
+### 3) Sai Harshvardhan Mylavarapu - 16308226
+### 4) Yousef Almutairi - 16305693
+
 
 If you are using Kaggle challenge provide the link below (if not put NA): 
 Data link: NA
